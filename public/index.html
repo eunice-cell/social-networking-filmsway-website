@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FILMSWAY</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="access-container">
+        <header class="intro">
+            <h1>FILMSWAY</h1>
+            <p>Every movie has a story</p>
+            <p>Every ending starts a conversation</p>
+        </header>
+<!--LOGIN FORM-->
+        <section class="auth-sec" id="loginSection">
+            <h2>Welcome back.</h2>
+            <p class="subtitle"> Sign in and reconnect with your movies mates.</p>
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                <input type="password" id="loginPassword" placeholder="Enter your Password" required>
+
+                <button type="submit">Login</button>
+                <p id="loginMessage" class="message"></p>
+                
+            </form>
+
+            <p class="switch-text">
+                Don't have an account?
+                <a href="#" id="showRegister">signup</a>
+            </p>
+        </section>
+<!--REGISTRATION FORM-->
+
+         <section class="auth-sec" id="registerSection" hidden>
+
+            <h2>Join Filmsway</h2>
+            <p class="subtitle"> Just finished a movie and wanna yap about it. You're in the right place</p>
+
+            <form id="registerForm">
+
+                <input type="text" id="registerUsername" placeholder="choose username" required>
+                <input type="email" id="registerEmail" placeholder="enter your email" required>
+                <input type="password" id="registerPassword" placeholder="create a password" required>
+                <input type="password" id="confirmPassword" placeholder="confirm your password" required>
+
+                <button type="submit">Register</button>
+                <p id="registerMessage" class="message"></p>
+            </form>
+
+            <p class="switch-text">
+                Already have an account? 
+                <a href="#" id="showLogin">Login</a>
+            </p>
+         </section>
+         
+
+    </main>
+
+    <script src="js/films.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        rgba(22, 9, 15, 1),
+        rgba(50, 16, 29, 1),
+        rgba(16, 7, 12, 1)
+    );
+    color: rgba(243, 233, 233, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+.access-container {
+    width:100%;
+    max-width: 430px;
+}
+    
+.intro{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.intro h1 {
+    font-size: 38px;
+    letter-spacing: 4px;
+    color: rgba(217,154,175,1);
+}
+.intro p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+.access-container {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+.access-container h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: rgba(199, 170, 180, 1);
+    font-size: 13px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+form input {
+    width: 100%;
+    padding:13px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    outline: none;
+}
+
+form input::focus {
+    border-color: rgba(217,154,175,1);
+}
+
+form input::placeholder {
+    color: rgba(189, 168, 176, 1)
+}
+
+form button {
+    width:100%;
+    padding:14px;
+    border: none;
+    border-radius: 9px;
+    background: rgba(120, 51, 78, 1);
+    color: rgba(255, 255, 255, 0.1);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: rgba(153, 74, 103, 1);
+}
+
+.switch-text {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 13px;
+    color: rgba(199, 170, 180, 1);
+}
+
+.switch-text a {
+    color: rgba(230, 168, 187, 1);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.switch-text a:hover {
+    text-decoration: underline;
+
+}
+
+.message {
+    font-size: 13px;
+    margin-top: 12px;
+    text-align: center;
+}
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 480px) {
+    .access-container {
+        padding: 24px;
+
+    }
+
+    .intro h1{
+        font-size: 32px;
+    }
+}
